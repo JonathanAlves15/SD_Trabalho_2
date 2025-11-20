@@ -1,7 +1,7 @@
 public class Laboratorio extends EspacoFisico {
     private String tipoEquipamento;
 
-    public Laboratorio(String id, String nome, int capacidade, String campusId, String tipoEquipamento) {
+    public Laboratorio(int id, String nome, int capacidade, int campusId, String tipoEquipamento) {
         super(id, nome, capacidade, campusId);
         this.tipoEquipamento = tipoEquipamento;
     }

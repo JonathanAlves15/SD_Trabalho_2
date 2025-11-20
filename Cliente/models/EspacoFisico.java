@@ -1,23 +1,23 @@
 public abstract class EspacoFisico {
-    protected String id;
+    protected int id;
     protected String nome;
     protected int capacidade;
-    protected String campusId;
+    protected int campusId;
 
-    public EspacoFisico(String id, String nome, int capacidade, String campusId) {
+    public EspacoFisico(int id, String nome, int capacidade, int campusId) {
         this.id = id;
         this.nome = nome;
         this.capacidade = capacidade;
         this.campusId = campusId;
     }
     
-    public String getId() { return id; }
+    public int getId() { return id; }
     public String getNome() { return nome; }
     public int getCapacidade() { return capacidade; }
-    public String getCampusId() { return campusId; }
+    public int getCampusId() { return campusId; }
 
-    public void setId(String id) { this.id = id; }
+    public void setId(int id) { this.id = id; }
     public void setNome(String nome) { this.nome = nome; }
     public void setCapacidade(int capacidade) { this.capacidade = capacidade; }
-    public void setCampusId(String campusId) { this.campusId = campusId; }
+    public void setCampusId(int campusId) { this.campusId = campusId; }
 }

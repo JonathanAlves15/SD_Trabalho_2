@@ -1,7 +1,7 @@
 public class Auditorio extends EspacoFisico {
     private boolean temPalco;
 
-    public Auditorio(String id, String nome, int capacidade, String campusId, boolean temPalco) {
+    public Auditorio(int id, String nome, int capacidade, int campusId, boolean temPalco) {
         super(id, nome, capacidade, campusId);
         this.temPalco = temPalco;
     }
